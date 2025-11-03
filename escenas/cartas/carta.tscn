@@ -1,0 +1,59 @@
+[gd_scene load_steps=5 format=3 uid="uid://cfred6r214tae"]
+
+[ext_resource type="Script" uid="uid://besr6m1qlv5fp" path="res://scripts/Carta.cs" id="1_yo80u"]
+[ext_resource type="Texture2D" uid="uid://c1tp7pqe622b5" path="res://icon.svg" id="2_sllcx"]
+[ext_resource type="PackedScene" uid="uid://bomo4jwkdmq86" path="res://escenas/dado.tscn" id="3_sllcx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sllcx"]
+size = Vector2(128, 128)
+
+[node name="Carta" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_yo80u")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_sllcx")
+
+[node name="Labels" type="Node2D" parent="."]
+
+[node name="LabelNombre" type="Label" parent="Labels"]
+offset_left = -62.0
+offset_top = -112.0
+offset_right = 62.0
+offset_bottom = -89.0
+text = "Nombre"
+horizontal_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="LabelCoste" type="Label" parent="Labels"]
+offset_left = -64.0
+offset_top = 64.0
+offset_right = 64.0
+offset_bottom = 87.0
+text = "xxx"
+horizontal_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="Descripcion" type="BoxContainer" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -73.0
+offset_top = -285.0
+offset_right = 73.0
+offset_bottom = -112.0
+alignment = 2
+vertical = true
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_sllcx")
+
+[node name="Dados" type="Node" parent="."]
+
+[node name="Dado" parent="Dados" instance=ExtResource("3_sllcx")]
+cantidadMinima = 1
+cantidadMaxima = 2

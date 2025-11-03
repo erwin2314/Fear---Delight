@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://nghcganvvq1u"]
+
+[ext_resource type="PackedScene" uid="uid://cfred6r214tae" path="res://escenas/cartas/carta.tscn" id="1_vb5qb"]
+
+[node name="Pruebas" type="Node2D"]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_left = 2.0
+offset_top = 564.0
+offset_right = 1150.0
+offset_bottom = 721.0
+theme_override_constants/separation = 150
+alignment = 1
+
+[node name="Carta" parent="HBoxContainer" instance=ExtResource("1_vb5qb")]
+layout_mode = 2
+
+[node name="Carta2" parent="HBoxContainer" instance=ExtResource("1_vb5qb")]
+layout_mode = 2

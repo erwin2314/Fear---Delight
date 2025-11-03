@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bomo4jwkdmq86"]
+
+[ext_resource type="Script" uid="uid://coe5ur4d3x1bh" path="res://scripts/Dado.cs" id="1_jhoop"]
+
+[node name="Dado" type="Node"]
+script = ExtResource("1_jhoop")
+tipoDeDado = 1
